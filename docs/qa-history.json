@@ -1,0 +1,3289 @@
+[
+ {
+  "run": "audio",
+  "sha256": "ef187bc3a3327f42c6d8e3b109c8deb6c966fb01c40dd0f9d6d6908df2109263",
+  "metrics": {
+   "steps": 7,
+   "peak_input_tokens": 9717,
+   "sum_input_tokens": 56474,
+   "frames": 0,
+   "jpeg_bytes": 0,
+   "wav_bytes": 1343744,
+   "views": 16,
+   "revisits": 15,
+   "failed_views": 0,
+   "over_budget_steps": 0
+  },
+  "usage": {
+   "input": 48794,
+   "output": 1550,
+   "reasoning": 46,
+   "cache_read": 7680,
+   "cache_write": 0,
+   "responses": 7,
+   "wall_ms": 67656,
+   "stream_end_minus_created_ms": 67215,
+   "tool_sum_ms": 1558,
+   "cost_usd": null
+  },
+  "grade": {
+   "points": 6,
+   "total": 6,
+   "scores": {
+    "beep_ms": 5,
+    "phrase": 1
+   },
+   "passed": true
+  },
+  "events": [
+   {
+    "expected": {
+     "number": 140,
+     "color": "purple",
+     "flash_ms": 840,
+     "beep_ms": 600,
+     "offset_ms": -240
+    },
+    "reported": {
+     "beep_ms": 600
+    },
+    "error_ms": {
+     "beep_ms": 0
+    },
+    "clear_flash_pts_ms": [],
+    "clear_wav_pages": [
+     1,
+     2,
+     7,
+     12
+    ]
+   },
+   {
+    "expected": {
+     "number": 870,
+     "color": "orange",
+     "flash_ms": 3800,
+     "beep_ms": 3800,
+     "offset_ms": 0
+    },
+    "reported": {
+     "beep_ms": 3800
+    },
+    "error_ms": {
+     "beep_ms": 0
+    },
+    "clear_flash_pts_ms": [],
+    "clear_wav_pages": [
+     1,
+     3,
+     8,
+     12
+    ]
+   },
+   {
+    "expected": {
+     "number": 368,
+     "color": "yellow",
+     "flash_ms": 6400,
+     "beep_ms": 6120,
+     "offset_ms": -280
+    },
+    "reported": {
+     "beep_ms": 6160
+    },
+    "error_ms": {
+     "beep_ms": 40
+    },
+    "clear_flash_pts_ms": [],
+    "clear_wav_pages": [
+     1,
+     9,
+     13
+    ]
+   },
+   {
+    "expected": {
+     "number": 170,
+     "color": "blue",
+     "flash_ms": 8360,
+     "beep_ms": 8600,
+     "offset_ms": 240
+    },
+    "reported": {
+     "beep_ms": 8540
+    },
+    "error_ms": {
+     "beep_ms": -60
+    },
+    "clear_flash_pts_ms": [],
+    "clear_wav_pages": [
+     1,
+     13,
+     16
+    ]
+   },
+   {
+    "expected": {
+     "number": 379,
+     "color": "green",
+     "flash_ms": 10800,
+     "beep_ms": 11200,
+     "offset_ms": 400
+    },
+    "reported": {
+     "beep_ms": 11280
+    },
+    "error_ms": {
+     "beep_ms": 80
+    },
+    "clear_flash_pts_ms": [],
+    "clear_wav_pages": [
+     1,
+     14
+    ]
+   }
+  ],
+  "pages": [
+   {
+    "step": 2,
+    "interval_ms": [
+     0.0,
+     18560.0
+    ],
+    "fps": 1.0,
+    "jpeg_ms": [],
+    "wav_bytes": 593964,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 3,
+    "interval_ms": [
+     600.0,
+     820.0
+    ],
+    "fps": 1.0,
+    "jpeg_ms": [],
+    "wav_bytes": 7084,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 3,
+    "interval_ms": [
+     3800.0,
+     4020.0
+    ],
+    "fps": 1.0,
+    "jpeg_ms": [],
+    "wav_bytes": 7084,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 3,
+    "interval_ms": [
+     6160.0,
+     6380.0
+    ],
+    "fps": 1.0,
+    "jpeg_ms": [],
+    "wav_bytes": 7084,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 3,
+    "interval_ms": [
+     9080.0,
+     9300.0
+    ],
+    "fps": 1.0,
+    "jpeg_ms": [],
+    "wav_bytes": 7084,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 3,
+    "interval_ms": [
+     11650.0,
+     11870.0
+    ],
+    "fps": 1.0,
+    "jpeg_ms": [],
+    "wav_bytes": 7084,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 4,
+    "interval_ms": [
+     450.0,
+     950.0
+    ],
+    "fps": 1.0,
+    "jpeg_ms": [],
+    "wav_bytes": 16044,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 4,
+    "interval_ms": [
+     3650.0,
+     4150.0
+    ],
+    "fps": 1.0,
+    "jpeg_ms": [],
+    "wav_bytes": 16044,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 4,
+    "interval_ms": [
+     6010.0,
+     6510.0
+    ],
+    "fps": 1.0,
+    "jpeg_ms": [],
+    "wav_bytes": 16044,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 4,
+    "interval_ms": [
+     8750.0,
+     9850.0
+    ],
+    "fps": 1.0,
+    "jpeg_ms": [],
+    "wav_bytes": 35244,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 4,
+    "interval_ms": [
+     11300.0,
+     12400.0
+    ],
+    "fps": 1.0,
+    "jpeg_ms": [],
+    "wav_bytes": 35244,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 5,
+    "interval_ms": [
+     0.0,
+     4500.0
+    ],
+    "fps": 1.0,
+    "jpeg_ms": [],
+    "wav_bytes": 144044,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 5,
+    "interval_ms": [
+     4500.0,
+     8800.0
+    ],
+    "fps": 1.0,
+    "jpeg_ms": [],
+    "wav_bytes": 137644,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 5,
+    "interval_ms": [
+     9800.0,
+     13000.0
+    ],
+    "fps": 1.0,
+    "jpeg_ms": [],
+    "wav_bytes": 102444,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 5,
+    "interval_ms": [
+     13000.0,
+     18560.0
+    ],
+    "fps": 1.0,
+    "jpeg_ms": [],
+    "wav_bytes": 177964,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 6,
+    "interval_ms": [
+     8300.0,
+     9350.0
+    ],
+    "fps": 1.0,
+    "jpeg_ms": [],
+    "wav_bytes": 33644,
+    "ambiguous_budget": false
+   }
+  ]
+ },
+ {
+  "run": "av",
+  "sha256": "426d4945a0f7156950f6afee9902a8b51d8f770189c090747a2579f47eb2d9f3",
+  "metrics": {
+   "steps": 7,
+   "peak_input_tokens": 10983,
+   "sum_input_tokens": 63156,
+   "frames": 208,
+   "jpeg_bytes": 184531,
+   "wav_bytes": 1452224,
+   "views": 16,
+   "revisits": 15,
+   "failed_views": 0,
+   "over_budget_steps": 2
+  },
+  "usage": {
+   "input": 58548,
+   "output": 1755,
+   "reasoning": 174,
+   "cache_read": 4608,
+   "cache_write": 0,
+   "responses": 7,
+   "wall_ms": 73237,
+   "stream_end_minus_created_ms": 71474,
+   "tool_sum_ms": 5016,
+   "cost_usd": null
+  },
+  "grade": {
+   "points": 21,
+   "total": 31,
+   "scores": {
+    "number": 6,
+    "color": 6,
+    "flash_ms": 6,
+    "beep_ms": 1,
+    "offset_ms": 1,
+    "phrase": 1
+   },
+   "passed": false
+  },
+  "events": [
+   {
+    "expected": {
+     "number": 109,
+     "color": "green",
+     "flash_ms": 1160,
+     "beep_ms": 1640,
+     "offset_ms": 480
+    },
+    "reported": {
+     "number": 109,
+     "color": "green",
+     "flash_ms": 1160,
+     "beep_ms": 1040,
+     "offset_ms": -120
+    },
+    "error_ms": {
+     "flash_ms": 0,
+     "beep_ms": -600,
+     "offset_ms": -600
+    },
+    "clear_flash_pts_ms": [
+     1160,
+     1200,
+     1240,
+     1280,
+     1320
+    ],
+    "clear_wav_pages": [
+     1
+    ]
+   },
+   {
+    "expected": {
+     "number": 106,
+     "color": "red",
+     "flash_ms": 3800,
+     "beep_ms": 3320,
+     "offset_ms": -480
+    },
+    "reported": {
+     "number": 106,
+     "color": "red",
+     "flash_ms": 3800,
+     "beep_ms": 3680,
+     "offset_ms": -120
+    },
+    "error_ms": {
+     "flash_ms": 0,
+     "beep_ms": 360,
+     "offset_ms": 360
+    },
+    "clear_flash_pts_ms": [
+     3880
+    ],
+    "clear_wav_pages": [
+     1
+    ]
+   },
+   {
+    "expected": {
+     "number": 426,
+     "color": "orange",
+     "flash_ms": 6120,
+     "beep_ms": 6120,
+     "offset_ms": 0
+    },
+    "reported": {
+     "number": 426,
+     "color": "orange",
+     "flash_ms": 6120,
+     "beep_ms": 6120,
+     "offset_ms": 0
+    },
+    "error_ms": {
+     "flash_ms": 0,
+     "beep_ms": 0,
+     "offset_ms": 0
+    },
+    "clear_flash_pts_ms": [
+     6120,
+     6160,
+     6200,
+     6240,
+     6280
+    ],
+    "clear_wav_pages": [
+     1,
+     6,
+     13
+    ]
+   },
+   {
+    "expected": {
+     "number": 931,
+     "color": "yellow",
+     "flash_ms": 8560,
+     "beep_ms": 8160,
+     "offset_ms": -400
+    },
+    "reported": {
+     "number": 931,
+     "color": "yellow",
+     "flash_ms": 8560,
+     "beep_ms": 8440,
+     "offset_ms": -120
+    },
+    "error_ms": {
+     "flash_ms": 0,
+     "beep_ms": 280,
+     "offset_ms": 280
+    },
+    "clear_flash_pts_ms": [
+     8640
+    ],
+    "clear_wav_pages": [
+     1,
+     7
+    ]
+   },
+   {
+    "expected": {
+     "number": 578,
+     "color": "purple",
+     "flash_ms": 10920,
+     "beep_ms": 11320,
+     "offset_ms": 400
+    },
+    "reported": {
+     "number": 578,
+     "color": "purple",
+     "flash_ms": 10920,
+     "beep_ms": 11000,
+     "offset_ms": 80
+    },
+    "error_ms": {
+     "flash_ms": 0,
+     "beep_ms": -320,
+     "offset_ms": -320
+    },
+    "clear_flash_pts_ms": [
+     11000
+    ],
+    "clear_wav_pages": [
+     1,
+     7
+    ]
+   },
+   {
+    "expected": {
+     "number": 530,
+     "color": "blue",
+     "flash_ms": 13040,
+     "beep_ms": 13440,
+     "offset_ms": 400
+    },
+    "reported": {
+     "number": 530,
+     "color": "blue",
+     "flash_ms": 13040,
+     "beep_ms": 13160,
+     "offset_ms": 120
+    },
+    "error_ms": {
+     "flash_ms": 0,
+     "beep_ms": -280,
+     "offset_ms": -280
+    },
+    "clear_flash_pts_ms": [
+     13120
+    ],
+    "clear_wav_pages": [
+     1,
+     7
+    ]
+   }
+  ],
+  "pages": [
+   {
+    "step": 2,
+    "interval_ms": [
+     0.0,
+     21000.0
+    ],
+    "fps": 1.0,
+    "jpeg_ms": [
+     0,
+     1000,
+     2000,
+     3000,
+     4000,
+     5000,
+     6000,
+     7000,
+     8000,
+     9000,
+     10000,
+     11000,
+     12000,
+     13000,
+     14000,
+     15000,
+     16000,
+     17000,
+     18000,
+     19000,
+     20000
+    ],
+    "wav_bytes": 672044,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 3,
+    "interval_ms": [
+     1200.0,
+     2160.0
+    ],
+    "fps": 25.0,
+    "jpeg_ms": [
+     1200,
+     1240,
+     1280,
+     1320,
+     1360,
+     1400,
+     1440,
+     1480,
+     1520,
+     1560,
+     1600,
+     1640,
+     1680,
+     1720,
+     1760,
+     1800,
+     1840,
+     1880,
+     1920,
+     1960,
+     2000,
+     2040,
+     2080,
+     2120
+    ],
+    "wav_bytes": 30764,
+    "ambiguous_budget": true
+   },
+   {
+    "step": 3,
+    "interval_ms": [
+     3360.0,
+     4320.0
+    ],
+    "fps": 25.0,
+    "jpeg_ms": [
+     3360,
+     3400,
+     3440,
+     3480,
+     3520,
+     3560,
+     3600,
+     3640,
+     3680,
+     3720,
+     3760,
+     3800,
+     3840,
+     3880,
+     3920,
+     3960,
+     4000,
+     4040,
+     4080,
+     4120,
+     4160,
+     4200,
+     4240,
+     4280
+    ],
+    "wav_bytes": 30764,
+    "ambiguous_budget": true
+   },
+   {
+    "step": 3,
+    "interval_ms": [
+     6280.0,
+     7240.0
+    ],
+    "fps": 25.0,
+    "jpeg_ms": [
+     6280,
+     6320,
+     6360,
+     6400,
+     6440,
+     6480,
+     6520,
+     6560,
+     6600,
+     6640,
+     6680,
+     6720,
+     6760,
+     6800,
+     6840,
+     6880,
+     6920,
+     6960,
+     7000,
+     7040,
+     7080,
+     7120,
+     7160,
+     7200
+    ],
+    "wav_bytes": 30764,
+    "ambiguous_budget": true
+   },
+   {
+    "step": 4,
+    "interval_ms": [
+     960.0,
+     1560.0
+    ],
+    "fps": 25.0,
+    "jpeg_ms": [
+     960,
+     1000,
+     1040,
+     1080,
+     1120,
+     1160,
+     1200,
+     1240,
+     1280,
+     1320,
+     1360,
+     1400,
+     1440,
+     1480,
+     1520
+    ],
+    "wav_bytes": 19244,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 4,
+    "interval_ms": [
+     5800.0,
+     6320.0
+    ],
+    "fps": 25.0,
+    "jpeg_ms": [
+     5800,
+     5840,
+     5880,
+     5920,
+     5960,
+     6000,
+     6040,
+     6080,
+     6120,
+     6160,
+     6200,
+     6240,
+     6280
+    ],
+    "wav_bytes": 16684,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 4,
+    "interval_ms": [
+     7000.0,
+     21000.0
+    ],
+    "fps": 1.0,
+    "jpeg_ms": [],
+    "wav_bytes": 448044,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 5,
+    "interval_ms": [
+     8000.0,
+     8920.0
+    ],
+    "fps": 25.0,
+    "jpeg_ms": [
+     8000,
+     8040,
+     8080,
+     8120,
+     8160,
+     8200,
+     8240,
+     8280,
+     8320,
+     8360,
+     8400,
+     8440,
+     8480,
+     8520,
+     8560,
+     8600,
+     8640,
+     8680,
+     8720,
+     8760,
+     8800,
+     8840,
+     8880
+    ],
+    "wav_bytes": 29484,
+    "ambiguous_budget": true
+   },
+   {
+    "step": 5,
+    "interval_ms": [
+     10760.0,
+     11640.0
+    ],
+    "fps": 25.0,
+    "jpeg_ms": [
+     10760,
+     10800,
+     10840,
+     10880,
+     10920,
+     10960,
+     11000,
+     11040,
+     11080,
+     11120,
+     11160,
+     11200,
+     11240,
+     11280,
+     11320,
+     11360,
+     11400,
+     11440,
+     11480,
+     11520,
+     11560,
+     11600
+    ],
+    "wav_bytes": 28204,
+    "ambiguous_budget": true
+   },
+   {
+    "step": 5,
+    "interval_ms": [
+     13000.0,
+     13960.0
+    ],
+    "fps": 25.0,
+    "jpeg_ms": [
+     13000,
+     13040,
+     13080,
+     13120,
+     13160,
+     13200,
+     13240,
+     13280,
+     13320,
+     13360,
+     13400,
+     13440,
+     13480,
+     13520,
+     13560,
+     13600,
+     13640,
+     13680,
+     13720,
+     13760,
+     13800,
+     13840,
+     13880,
+     13920
+    ],
+    "wav_bytes": 30764,
+    "ambiguous_budget": true
+   },
+   {
+    "step": 6,
+    "interval_ms": [
+     960.0,
+     1560.0
+    ],
+    "fps": 4.0,
+    "jpeg_ms": [
+     960,
+     1240,
+     1480
+    ],
+    "wav_bytes": 19244,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 6,
+    "interval_ms": [
+     3600.0,
+     4200.0
+    ],
+    "fps": 4.0,
+    "jpeg_ms": [
+     3600,
+     3880,
+     4120
+    ],
+    "wav_bytes": 19244,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 6,
+    "interval_ms": [
+     5920.0,
+     6520.0
+    ],
+    "fps": 4.0,
+    "jpeg_ms": [
+     5920,
+     6200,
+     6440
+    ],
+    "wav_bytes": 19244,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 6,
+    "interval_ms": [
+     8360.0,
+     8960.0
+    ],
+    "fps": 4.0,
+    "jpeg_ms": [
+     8360,
+     8640,
+     8880
+    ],
+    "wav_bytes": 19244,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 6,
+    "interval_ms": [
+     10720.0,
+     11320.0
+    ],
+    "fps": 4.0,
+    "jpeg_ms": [
+     10720,
+     11000,
+     11240
+    ],
+    "wav_bytes": 19244,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 6,
+    "interval_ms": [
+     12840.0,
+     13440.0
+    ],
+    "fps": 4.0,
+    "jpeg_ms": [
+     12840,
+     13120,
+     13360
+    ],
+    "wav_bytes": 19244,
+    "ambiguous_budget": false
+   }
+  ]
+ },
+ {
+  "run": "frames",
+  "sha256": "cb159c0801fae1fd73b1e8186c205bd641a444f130a8e1c59a5d5781e0055d7d",
+  "metrics": {
+   "steps": 15,
+   "peak_input_tokens": 9335,
+   "sum_input_tokens": 126247,
+   "frames": 217,
+   "jpeg_bytes": 220531,
+   "wav_bytes": 0,
+   "views": 13,
+   "revisits": 12,
+   "failed_views": 0,
+   "over_budget_steps": 0
+  },
+  "usage": {
+   "input": 105127,
+   "output": 1749,
+   "reasoning": 23,
+   "cache_read": 21120,
+   "cache_write": 0,
+   "responses": 15,
+   "wall_ms": 120792,
+   "stream_end_minus_created_ms": 119499,
+   "tool_sum_ms": 1673,
+   "cost_usd": null
+  },
+  "grade": {
+   "points": 15,
+   "total": 15,
+   "scores": {
+    "number": 5,
+    "color": 5,
+    "flash_ms": 5
+   },
+   "passed": true
+  },
+  "events": [
+   {
+    "expected": {
+     "number": 312,
+     "color": "orange",
+     "flash_ms": 960,
+     "beep_ms": 960,
+     "offset_ms": 0
+    },
+    "reported": {
+     "number": 312,
+     "color": "orange",
+     "flash_ms": 960
+    },
+    "error_ms": {
+     "flash_ms": 0
+    },
+    "clear_flash_pts_ms": [
+     960,
+     1000,
+     1040,
+     1080,
+     1120
+    ],
+    "clear_wav_pages": []
+   },
+   {
+    "expected": {
+     "number": 652,
+     "color": "red",
+     "flash_ms": 3960,
+     "beep_ms": 4360,
+     "offset_ms": 400
+    },
+    "reported": {
+     "number": 652,
+     "color": "red",
+     "flash_ms": 3960
+    },
+    "error_ms": {
+     "flash_ms": 0
+    },
+    "clear_flash_pts_ms": [
+     3960,
+     4000,
+     4080
+    ],
+    "clear_wav_pages": []
+   },
+   {
+    "expected": {
+     "number": 613,
+     "color": "purple",
+     "flash_ms": 6400,
+     "beep_ms": 6640,
+     "offset_ms": 240
+    },
+    "reported": {
+     "number": 613,
+     "color": "purple",
+     "flash_ms": 6400
+    },
+    "error_ms": {
+     "flash_ms": 0
+    },
+    "clear_flash_pts_ms": [
+     6400,
+     6440,
+     6480
+    ],
+    "clear_wav_pages": []
+   },
+   {
+    "expected": {
+     "number": 381,
+     "color": "green",
+     "flash_ms": 8080,
+     "beep_ms": 7840,
+     "offset_ms": -240
+    },
+    "reported": {
+     "number": 381,
+     "color": "green",
+     "flash_ms": 8080
+    },
+    "error_ms": {
+     "flash_ms": 0
+    },
+    "clear_flash_pts_ms": [
+     8080,
+     8120,
+     8160,
+     8200,
+     8240
+    ],
+    "clear_wav_pages": []
+   },
+   {
+    "expected": {
+     "number": 344,
+     "color": "blue",
+     "flash_ms": 10520,
+     "beep_ms": 10920,
+     "offset_ms": 400
+    },
+    "reported": {
+     "number": 344,
+     "color": "blue",
+     "flash_ms": 10520
+    },
+    "error_ms": {
+     "flash_ms": 0
+    },
+    "clear_flash_pts_ms": [
+     10520,
+     10560,
+     10600,
+     10640,
+     10680
+    ],
+    "clear_wav_pages": []
+   }
+  ],
+  "pages": [
+   {
+    "step": 2,
+    "interval_ms": [
+     0.0,
+     18760.0
+    ],
+    "fps": 1.25,
+    "jpeg_ms": [
+     0,
+     800,
+     1600,
+     2400,
+     3200,
+     4000,
+     4800,
+     5600,
+     6400,
+     7200,
+     8000,
+     8800,
+     9600,
+     10400,
+     11200,
+     12000,
+     12800,
+     13600,
+     14400,
+     15200,
+     16000,
+     16800,
+     17600,
+     18400
+    ],
+    "wav_bytes": 0,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 3,
+    "interval_ms": [
+     40.0,
+     1960.0
+    ],
+    "fps": 12.5,
+    "jpeg_ms": [
+     40,
+     120,
+     200,
+     280,
+     360,
+     440,
+     520,
+     600,
+     680,
+     760,
+     840,
+     920,
+     1000,
+     1080,
+     1160,
+     1240,
+     1320,
+     1400,
+     1480,
+     1560,
+     1640,
+     1720,
+     1800,
+     1880
+    ],
+    "wav_bytes": 0,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 4,
+    "interval_ms": [
+     1920.0,
+     4800.0
+    ],
+    "fps": 8.333333333333334,
+    "jpeg_ms": [
+     1920,
+     2040,
+     2160,
+     2280,
+     2400,
+     2520,
+     2640,
+     2760,
+     2880,
+     3000,
+     3120,
+     3240,
+     3360,
+     3480,
+     3600,
+     3720,
+     3840,
+     3960,
+     4080,
+     4200,
+     4320,
+     4440,
+     4560,
+     4680
+    ],
+    "wav_bytes": 0,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 5,
+    "interval_ms": [
+     4800.0,
+     7680.0
+    ],
+    "fps": 8.333333333333334,
+    "jpeg_ms": [
+     4800,
+     4920,
+     5040,
+     5160,
+     5280,
+     5400,
+     5520,
+     5640,
+     5760,
+     5880,
+     6000,
+     6120,
+     6240,
+     6360,
+     6480,
+     6600,
+     6720,
+     6840,
+     6960,
+     7080,
+     7200,
+     7320,
+     7440,
+     7560
+    ],
+    "wav_bytes": 0,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 6,
+    "interval_ms": [
+     7680.0,
+     10560.0
+    ],
+    "fps": 8.333333333333334,
+    "jpeg_ms": [
+     7680,
+     7800,
+     7920,
+     8040,
+     8160,
+     8280,
+     8400,
+     8520,
+     8640,
+     8760,
+     8880,
+     9000,
+     9120,
+     9240,
+     9360,
+     9480,
+     9600,
+     9720,
+     9840,
+     9960,
+     10080,
+     10200,
+     10320,
+     10440
+    ],
+    "wav_bytes": 0,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 7,
+    "interval_ms": [
+     10560.0,
+     13440.0
+    ],
+    "fps": 8.333333333333334,
+    "jpeg_ms": [
+     10560,
+     10680,
+     10800,
+     10920,
+     11040,
+     11160,
+     11280,
+     11400,
+     11520,
+     11640,
+     11760,
+     11880,
+     12000,
+     12120,
+     12240,
+     12360,
+     12480,
+     12600,
+     12720,
+     12840,
+     12960,
+     13080,
+     13200,
+     13320
+    ],
+    "wav_bytes": 0,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 8,
+    "interval_ms": [
+     13440.0,
+     16320.0
+    ],
+    "fps": 8.333333333333334,
+    "jpeg_ms": [
+     13440,
+     13560,
+     13680,
+     13800,
+     13920,
+     14040,
+     14160,
+     14280,
+     14400,
+     14520,
+     14640,
+     14760,
+     14880,
+     15000,
+     15120,
+     15240,
+     15360,
+     15480,
+     15600,
+     15720,
+     15840,
+     15960,
+     16080,
+     16200
+    ],
+    "wav_bytes": 0,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 9,
+    "interval_ms": [
+     16320.0,
+     18760.0
+    ],
+    "fps": 8.333333333333334,
+    "jpeg_ms": [
+     16320,
+     16440,
+     16560,
+     16680,
+     16800,
+     16920,
+     17040,
+     17160,
+     17280,
+     17400,
+     17520,
+     17640,
+     17760,
+     17880,
+     18000,
+     18120,
+     18240,
+     18360,
+     18480,
+     18600,
+     18720
+    ],
+    "wav_bytes": 0,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 10,
+    "interval_ms": [
+     920.0,
+     1160.0
+    ],
+    "fps": 25.0,
+    "jpeg_ms": [
+     920,
+     960,
+     1000,
+     1040,
+     1080,
+     1120
+    ],
+    "wav_bytes": 0,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 11,
+    "interval_ms": [
+     3840.0,
+     4040.0
+    ],
+    "fps": 25.0,
+    "jpeg_ms": [
+     3840,
+     3880,
+     3920,
+     3960,
+     4000
+    ],
+    "wav_bytes": 0,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 12,
+    "interval_ms": [
+     8040.0,
+     8280.0
+    ],
+    "fps": 25.0,
+    "jpeg_ms": [
+     8040,
+     8080,
+     8120,
+     8160,
+     8200,
+     8240
+    ],
+    "wav_bytes": 0,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 13,
+    "interval_ms": [
+     10440.0,
+     10760.0
+    ],
+    "fps": 25.0,
+    "jpeg_ms": [
+     10440,
+     10480,
+     10520,
+     10560,
+     10600,
+     10640,
+     10680,
+     10720
+    ],
+    "wav_bytes": 0,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 14,
+    "interval_ms": [
+     6360.0,
+     6480.0
+    ],
+    "fps": 25.0,
+    "jpeg_ms": [
+     6360,
+     6400,
+     6440
+    ],
+    "wav_bytes": 0,
+    "ambiguous_budget": false
+   }
+  ]
+ },
+ {
+  "run": "blind",
+  "sha256": "571c0a7f925f80f8c519f9ec72e0f4c9a295a31cb548c1cd9bf3f53f2b44eac7",
+  "metrics": {
+   "steps": 14,
+   "peak_input_tokens": 9955,
+   "sum_input_tokens": 117914,
+   "frames": 170,
+   "jpeg_bytes": 140204,
+   "wav_bytes": 1335104,
+   "views": 16,
+   "revisits": 15,
+   "failed_views": 0,
+   "over_budget_steps": 0
+  },
+  "usage": {
+   "input": 101018,
+   "output": 1997,
+   "reasoning": 86,
+   "cache_read": 16896,
+   "cache_write": 0,
+   "responses": 14,
+   "wall_ms": 130271,
+   "stream_end_minus_created_ms": 128637,
+   "tool_sum_ms": 2248,
+   "cost_usd": null
+  },
+  "grade": {
+   "points": 24,
+   "total": 26,
+   "scores": {
+    "number": 5,
+    "color": 5,
+    "flash_ms": 5,
+    "beep_ms": 4,
+    "offset_ms": 4,
+    "phrase": 1
+   },
+   "passed": false
+  },
+  "events": [
+   {
+    "expected": {
+     "number": 702,
+     "color": "red",
+     "flash_ms": 1600,
+     "beep_ms": 1600,
+     "offset_ms": 0
+    },
+    "reported": {
+     "number": 702,
+     "color": "red",
+     "flash_ms": 1600,
+     "beep_ms": 1440,
+     "offset_ms": -160
+    },
+    "error_ms": {
+     "flash_ms": 0,
+     "beep_ms": -160,
+     "offset_ms": -160
+    },
+    "clear_flash_pts_ms": [
+     1600,
+     1640,
+     1680,
+     1720,
+     1760
+    ],
+    "clear_wav_pages": [
+     1,
+     2
+    ]
+   },
+   {
+    "expected": {
+     "number": 721,
+     "color": "yellow",
+     "flash_ms": 3440,
+     "beep_ms": 3160,
+     "offset_ms": -280
+    },
+    "reported": {
+     "number": 721,
+     "color": "yellow",
+     "flash_ms": 3440,
+     "beep_ms": 3200,
+     "offset_ms": -240
+    },
+    "error_ms": {
+     "flash_ms": 0,
+     "beep_ms": 40,
+     "offset_ms": 40
+    },
+    "clear_flash_pts_ms": [
+     3440,
+     3480,
+     3520,
+     3560,
+     3600
+    ],
+    "clear_wav_pages": [
+     1,
+     3,
+     5,
+     12
+    ]
+   },
+   {
+    "expected": {
+     "number": 188,
+     "color": "blue",
+     "flash_ms": 6280,
+     "beep_ms": 6560,
+     "offset_ms": 280
+    },
+    "reported": {
+     "number": 188,
+     "color": "blue",
+     "flash_ms": 6280,
+     "beep_ms": 6560,
+     "offset_ms": 280
+    },
+    "error_ms": {
+     "flash_ms": 0,
+     "beep_ms": 0,
+     "offset_ms": 0
+    },
+    "clear_flash_pts_ms": [
+     6280,
+     6320,
+     6360,
+     6400,
+     6440
+    ],
+    "clear_wav_pages": [
+     1,
+     3,
+     6,
+     7,
+     13
+    ]
+   },
+   {
+    "expected": {
+     "number": 523,
+     "color": "orange",
+     "flash_ms": 8560,
+     "beep_ms": 8920,
+     "offset_ms": 360
+    },
+    "reported": {
+     "number": 523,
+     "color": "orange",
+     "flash_ms": 8560,
+     "beep_ms": 8960,
+     "offset_ms": 400
+    },
+    "error_ms": {
+     "flash_ms": 0,
+     "beep_ms": 40,
+     "offset_ms": 40
+    },
+    "clear_flash_pts_ms": [
+     8560,
+     8600,
+     8640,
+     8680,
+     8720
+    ],
+    "clear_wav_pages": [
+     1,
+     7,
+     8,
+     14,
+     16
+    ]
+   },
+   {
+    "expected": {
+     "number": 687,
+     "color": "purple",
+     "flash_ms": 11200,
+     "beep_ms": 10840,
+     "offset_ms": -360
+    },
+    "reported": {
+     "number": 687,
+     "color": "purple",
+     "flash_ms": 11200,
+     "beep_ms": 10880,
+     "offset_ms": -320
+    },
+    "error_ms": {
+     "flash_ms": 0,
+     "beep_ms": 40,
+     "offset_ms": 40
+    },
+    "clear_flash_pts_ms": [
+     11200,
+     11240,
+     11280,
+     11320,
+     11360
+    ],
+    "clear_wav_pages": [
+     1,
+     7,
+     9,
+     15
+    ]
+   }
+  ],
+  "pages": [
+   {
+    "step": 2,
+    "interval_ms": [
+     0.0,
+     19200.0
+    ],
+    "fps": 0.625,
+    "jpeg_ms": [
+     0,
+     1600,
+     3200,
+     4800,
+     6400,
+     8000,
+     9600,
+     11200,
+     12800,
+     14400,
+     16000,
+     17600
+    ],
+    "wav_bytes": 614444,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 3,
+    "interval_ms": [
+     1280.0,
+     1880.0
+    ],
+    "fps": 25.0,
+    "jpeg_ms": [
+     1280,
+     1320,
+     1360,
+     1400,
+     1440,
+     1480,
+     1520,
+     1560,
+     1600,
+     1640,
+     1680,
+     1720,
+     1760,
+     1800,
+     1840
+    ],
+    "wav_bytes": 19244,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 4,
+    "interval_ms": [
+     1920.0,
+     6720.0
+    ],
+    "fps": 5.0,
+    "jpeg_ms": [
+     1920,
+     2120,
+     2320,
+     2520,
+     2720,
+     2920,
+     3120,
+     3320,
+     3520,
+     3720,
+     3920,
+     4120,
+     4320,
+     4520,
+     4720,
+     4920,
+     5120,
+     5320,
+     5520,
+     5720,
+     5920,
+     6120,
+     6320,
+     6520
+    ],
+    "wav_bytes": 153644,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 5,
+    "interval_ms": [
+     3240.0,
+     3880.0
+    ],
+    "fps": 25.0,
+    "jpeg_ms": [
+     3240,
+     3280,
+     3320,
+     3360,
+     3400,
+     3440,
+     3480,
+     3520,
+     3560,
+     3600,
+     3640,
+     3680,
+     3720,
+     3760,
+     3800,
+     3840
+    ],
+    "wav_bytes": 20524,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 6,
+    "interval_ms": [
+     3000.0,
+     3500.0
+    ],
+    "fps": 1.0,
+    "jpeg_ms": [],
+    "wav_bytes": 16044,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 7,
+    "interval_ms": [
+     5960.0,
+     6760.0
+    ],
+    "fps": 25.0,
+    "jpeg_ms": [
+     5960,
+     6000,
+     6040,
+     6080,
+     6120,
+     6160,
+     6200,
+     6240,
+     6280,
+     6320,
+     6360,
+     6400,
+     6440,
+     6480,
+     6520,
+     6560,
+     6600,
+     6640,
+     6680,
+     6720
+    ],
+    "wav_bytes": 25644,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 8,
+    "interval_ms": [
+     6480.0,
+     11280.0
+    ],
+    "fps": 5.0,
+    "jpeg_ms": [
+     6480,
+     6680,
+     6880,
+     7080,
+     7280,
+     7480,
+     7680,
+     7880,
+     8080,
+     8280,
+     8480,
+     8680,
+     8880,
+     9080,
+     9280,
+     9480,
+     9680,
+     9880,
+     10080,
+     10280,
+     10480,
+     10680,
+     10880,
+     11080
+    ],
+    "wav_bytes": 153644,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 9,
+    "interval_ms": [
+     8480.0,
+     9160.0
+    ],
+    "fps": 25.0,
+    "jpeg_ms": [
+     8480,
+     8520,
+     8560,
+     8600,
+     8640,
+     8680,
+     8720,
+     8760,
+     8800,
+     8840,
+     8880,
+     8920,
+     8960,
+     9000,
+     9040,
+     9080,
+     9120
+    ],
+    "wav_bytes": 21804,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 10,
+    "interval_ms": [
+     10680.0,
+     11400.0
+    ],
+    "fps": 25.0,
+    "jpeg_ms": [
+     10680,
+     10720,
+     10760,
+     10800,
+     10840,
+     10880,
+     10920,
+     10960,
+     11000,
+     11040,
+     11080,
+     11120,
+     11160,
+     11200,
+     11240,
+     11280,
+     11320,
+     11360
+    ],
+    "wav_bytes": 23084,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 11,
+    "interval_ms": [
+     11400.0,
+     19200.0
+    ],
+    "fps": 3.0,
+    "jpeg_ms": [
+     11400,
+     11760,
+     12080,
+     12400,
+     12760,
+     13080,
+     13400,
+     13760,
+     14080,
+     14400,
+     14760,
+     15080,
+     15400,
+     15760,
+     16080,
+     16400,
+     16760,
+     17080,
+     17400,
+     17760,
+     18080,
+     18400,
+     18760,
+     19080
+    ],
+    "wav_bytes": 249644,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 12,
+    "interval_ms": [
+     1340.0,
+     1540.0
+    ],
+    "fps": 1.0,
+    "jpeg_ms": [],
+    "wav_bytes": 6444,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 12,
+    "interval_ms": [
+     3100.0,
+     3300.0
+    ],
+    "fps": 1.0,
+    "jpeg_ms": [],
+    "wav_bytes": 6444,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 12,
+    "interval_ms": [
+     6460.0,
+     6660.0
+    ],
+    "fps": 1.0,
+    "jpeg_ms": [],
+    "wav_bytes": 6444,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 12,
+    "interval_ms": [
+     8820.0,
+     9020.0
+    ],
+    "fps": 1.0,
+    "jpeg_ms": [],
+    "wav_bytes": 6444,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 12,
+    "interval_ms": [
+     10780.0,
+     10980.0
+    ],
+    "fps": 1.0,
+    "jpeg_ms": [],
+    "wav_bytes": 6444,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 13,
+    "interval_ms": [
+     8920.0,
+     9080.0
+    ],
+    "fps": 1.0,
+    "jpeg_ms": [],
+    "wav_bytes": 5164,
+    "ambiguous_budget": false
+   }
+  ]
+ },
+ {
+  "run": "blind_fresh",
+  "sha256": "3a0c2ea96e7b9da49471a9a61ae2383340b4f814d6e50ec7138e95461871fa91",
+  "metrics": {
+   "steps": 18,
+   "peak_input_tokens": 10372,
+   "sum_input_tokens": 154933,
+   "frames": 191,
+   "jpeg_bytes": 162500,
+   "wav_bytes": 1425664,
+   "views": 16,
+   "revisits": 15,
+   "failed_views": 0,
+   "over_budget_steps": 0
+  },
+  "usage": {
+   "input": 130357,
+   "output": 2184,
+   "reasoning": 325,
+   "cache_read": 24576,
+   "cache_write": 0,
+   "responses": 18,
+   "wall_ms": 178810,
+   "stream_end_minus_created_ms": 176279,
+   "tool_sum_ms": 2626,
+   "cost_usd": null
+  },
+  "grade": {
+   "points": 23,
+   "total": 31,
+   "scores": {
+    "number": 6,
+    "color": 6,
+    "flash_ms": 6,
+    "beep_ms": 2,
+    "offset_ms": 2,
+    "phrase": 1
+   },
+   "passed": false
+  },
+  "events": [
+   {
+    "expected": {
+     "number": 368,
+     "color": "orange",
+     "flash_ms": 1000,
+     "beep_ms": 1000,
+     "offset_ms": 0
+    },
+    "reported": {
+     "number": 368,
+     "color": "orange",
+     "flash_ms": 1000,
+     "beep_ms": 1160,
+     "offset_ms": 160
+    },
+    "error_ms": {
+     "flash_ms": 0,
+     "beep_ms": 160,
+     "offset_ms": 160
+    },
+    "clear_flash_pts_ms": [
+     1000,
+     1040,
+     1080,
+     1120,
+     1160
+    ],
+    "clear_wav_pages": [
+     1,
+     2
+    ]
+   },
+   {
+    "expected": {
+     "number": 388,
+     "color": "red",
+     "flash_ms": 3360,
+     "beep_ms": 3760,
+     "offset_ms": 400
+    },
+    "reported": {
+     "number": 388,
+     "color": "red",
+     "flash_ms": 3360,
+     "beep_ms": 3520,
+     "offset_ms": 160
+    },
+    "error_ms": {
+     "flash_ms": 0,
+     "beep_ms": -240,
+     "offset_ms": -240
+    },
+    "clear_flash_pts_ms": [
+     3360,
+     3400,
+     3440,
+     3480,
+     3520
+    ],
+    "clear_wav_pages": [
+     1,
+     3,
+     4
+    ]
+   },
+   {
+    "expected": {
+     "number": 549,
+     "color": "yellow",
+     "flash_ms": 5880,
+     "beep_ms": 6160,
+     "offset_ms": 280
+    },
+    "reported": {
+     "number": 549,
+     "color": "yellow",
+     "flash_ms": 5880,
+     "beep_ms": 6200,
+     "offset_ms": 320
+    },
+    "error_ms": {
+     "flash_ms": 0,
+     "beep_ms": 40,
+     "offset_ms": 40
+    },
+    "clear_flash_pts_ms": [
+     5880,
+     5920,
+     5960,
+     6000,
+     6040
+    ],
+    "clear_wav_pages": [
+     1,
+     3,
+     5,
+     12,
+     13
+    ]
+   },
+   {
+    "expected": {
+     "number": 991,
+     "color": "green",
+     "flash_ms": 8120,
+     "beep_ms": 8520,
+     "offset_ms": 400
+    },
+    "reported": {
+     "number": 991,
+     "color": "green",
+     "flash_ms": 8120,
+     "beep_ms": 8280,
+     "offset_ms": 160
+    },
+    "error_ms": {
+     "flash_ms": 0,
+     "beep_ms": -240,
+     "offset_ms": -240
+    },
+    "clear_flash_pts_ms": [
+     8120,
+     8160,
+     8200,
+     8240,
+     8280
+    ],
+    "clear_wav_pages": [
+     1,
+     6,
+     7
+    ]
+   },
+   {
+    "expected": {
+     "number": 596,
+     "color": "purple",
+     "flash_ms": 10560,
+     "beep_ms": 10920,
+     "offset_ms": 360
+    },
+    "reported": {
+     "number": 596,
+     "color": "purple",
+     "flash_ms": 10560,
+     "beep_ms": 10720,
+     "offset_ms": 160
+    },
+    "error_ms": {
+     "flash_ms": 0,
+     "beep_ms": -200,
+     "offset_ms": -200
+    },
+    "clear_flash_pts_ms": [
+     10560,
+     10600,
+     10640,
+     10680,
+     10720
+    ],
+    "clear_wav_pages": [
+     1,
+     6,
+     8
+    ]
+   },
+   {
+    "expected": {
+     "number": 606,
+     "color": "blue",
+     "flash_ms": 12960,
+     "beep_ms": 12480,
+     "offset_ms": -480
+    },
+    "reported": {
+     "number": 606,
+     "color": "blue",
+     "flash_ms": 12960,
+     "beep_ms": 12520,
+     "offset_ms": -440
+    },
+    "error_ms": {
+     "flash_ms": 0,
+     "beep_ms": 40,
+     "offset_ms": 40
+    },
+    "clear_flash_pts_ms": [
+     12960,
+     13000,
+     13040,
+     13080,
+     13120
+    ],
+    "clear_wav_pages": [
+     1,
+     10,
+     16
+    ]
+   }
+  ],
+  "pages": [
+   {
+    "step": 2,
+    "interval_ms": [
+     0.0,
+     21160.0
+    ],
+    "fps": 0.5,
+    "jpeg_ms": [
+     0,
+     2000,
+     4000,
+     6000,
+     8000,
+     10000,
+     12000,
+     14000,
+     16000,
+     18000,
+     20000
+    ],
+    "wav_bytes": 677164,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 3,
+    "interval_ms": [
+     600.0,
+     1560.0
+    ],
+    "fps": 25.0,
+    "jpeg_ms": [
+     600,
+     640,
+     680,
+     720,
+     760,
+     800,
+     840,
+     880,
+     920,
+     960,
+     1000,
+     1040,
+     1080,
+     1120,
+     1160,
+     1200,
+     1240,
+     1280,
+     1320,
+     1360,
+     1400,
+     1440,
+     1480,
+     1520
+    ],
+    "wav_bytes": 30764,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 4,
+    "interval_ms": [
+     1400.0,
+     6200.0
+    ],
+    "fps": 5.0,
+    "jpeg_ms": [
+     1400,
+     1600,
+     1800,
+     2000,
+     2200,
+     2400,
+     2600,
+     2800,
+     3000,
+     3200,
+     3400,
+     3600,
+     3800,
+     4000,
+     4200,
+     4400,
+     4600,
+     4800,
+     5000,
+     5200,
+     5400,
+     5600,
+     5800,
+     6000
+    ],
+    "wav_bytes": 153644,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 5,
+    "interval_ms": [
+     3200.0,
+     3800.0
+    ],
+    "fps": 25.0,
+    "jpeg_ms": [
+     3200,
+     3240,
+     3280,
+     3320,
+     3360,
+     3400,
+     3440,
+     3480,
+     3520,
+     3560,
+     3600,
+     3640,
+     3680,
+     3720,
+     3760
+    ],
+    "wav_bytes": 19244,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 6,
+    "interval_ms": [
+     5800.0,
+     6520.0
+    ],
+    "fps": 25.0,
+    "jpeg_ms": [
+     5800,
+     5840,
+     5880,
+     5920,
+     5960,
+     6000,
+     6040,
+     6080,
+     6120,
+     6160,
+     6200,
+     6240,
+     6280,
+     6320,
+     6360,
+     6400,
+     6440,
+     6480
+    ],
+    "wav_bytes": 23084,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 7,
+    "interval_ms": [
+     6400.0,
+     11200.0
+    ],
+    "fps": 5.0,
+    "jpeg_ms": [
+     6400,
+     6600,
+     6800,
+     7000,
+     7200,
+     7400,
+     7600,
+     7800,
+     8000,
+     8200,
+     8400,
+     8600,
+     8800,
+     9000,
+     9200,
+     9400,
+     9600,
+     9800,
+     10000,
+     10200,
+     10400,
+     10600,
+     10800,
+     11000
+    ],
+    "wav_bytes": 153644,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 8,
+    "interval_ms": [
+     8000.0,
+     8560.0
+    ],
+    "fps": 25.0,
+    "jpeg_ms": [
+     8000,
+     8040,
+     8080,
+     8120,
+     8160,
+     8200,
+     8240,
+     8280,
+     8320,
+     8360,
+     8400,
+     8440,
+     8480,
+     8520
+    ],
+    "wav_bytes": 17964,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 9,
+    "interval_ms": [
+     10400.0,
+     10960.0
+    ],
+    "fps": 25.0,
+    "jpeg_ms": [
+     10400,
+     10440,
+     10480,
+     10520,
+     10560,
+     10600,
+     10640,
+     10680,
+     10720,
+     10760,
+     10800,
+     10840,
+     10880,
+     10920
+    ],
+    "wav_bytes": 17964,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 10,
+    "interval_ms": [
+     12560.0,
+     13520.0
+    ],
+    "fps": 25.0,
+    "jpeg_ms": [
+     12560,
+     12600,
+     12640,
+     12680,
+     12720,
+     12760,
+     12800,
+     12840,
+     12880,
+     12920,
+     12960,
+     13000,
+     13040,
+     13080,
+     13120,
+     13160,
+     13200,
+     13240,
+     13280,
+     13320,
+     13360,
+     13400,
+     13440,
+     13480
+    ],
+    "wav_bytes": 30764,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 11,
+    "interval_ms": [
+     12280.0,
+     12750.0
+    ],
+    "fps": 1.0,
+    "jpeg_ms": [],
+    "wav_bytes": 15084,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 12,
+    "interval_ms": [
+     1080.0,
+     1400.0
+    ],
+    "fps": 1.0,
+    "jpeg_ms": [],
+    "wav_bytes": 10284,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 13,
+    "interval_ms": [
+     6120.0,
+     6480.0
+    ],
+    "fps": 1.0,
+    "jpeg_ms": [],
+    "wav_bytes": 11564,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 14,
+    "interval_ms": [
+     6000.0,
+     6200.0
+    ],
+    "fps": 1.0,
+    "jpeg_ms": [],
+    "wav_bytes": 6444,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 15,
+    "interval_ms": [
+     8200.0,
+     8500.0
+    ],
+    "fps": 1.0,
+    "jpeg_ms": [],
+    "wav_bytes": 9644,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 16,
+    "interval_ms": [
+     13520.0,
+     21160.0
+    ],
+    "fps": 3.0,
+    "jpeg_ms": [
+     13520,
+     13880,
+     14200,
+     14520,
+     14880,
+     15200,
+     15520,
+     15880,
+     16200,
+     16520,
+     16880,
+     17200,
+     17520,
+     17880,
+     18200,
+     18520,
+     18880,
+     19200,
+     19520,
+     19880,
+     20200,
+     20520,
+     20880
+    ],
+    "wav_bytes": 244524,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 17,
+    "interval_ms": [
+     12400.0,
+     12520.0
+    ],
+    "fps": 1.0,
+    "jpeg_ms": [],
+    "wav_bytes": 3884,
+    "ambiguous_budget": false
+   }
+  ]
+ },
+ {
+  "run": "av_fresh",
+  "sha256": "b05350f63bd9ba25251cc74250fbfc10d7bd3f65cb2582f2a0cdbb5dcae45cec",
+  "metrics": {
+   "steps": 18,
+   "peak_input_tokens": 9491,
+   "sum_input_tokens": 154442,
+   "frames": 188,
+   "jpeg_bytes": 166982,
+   "wav_bytes": 1620544,
+   "views": 16,
+   "revisits": 15,
+   "failed_views": 0,
+   "over_budget_steps": 0
+  },
+  "usage": {
+   "input": 129866,
+   "output": 2203,
+   "reasoning": 159,
+   "cache_read": 24576,
+   "cache_write": 0,
+   "responses": 18,
+   "wall_ms": 209145,
+   "stream_end_minus_created_ms": 206831,
+   "tool_sum_ms": 2407,
+   "cost_usd": null
+  },
+  "grade": {
+   "points": 23,
+   "total": 31,
+   "scores": {
+    "number": 6,
+    "color": 6,
+    "flash_ms": 6,
+    "beep_ms": 2,
+    "offset_ms": 2,
+    "phrase": 1
+   },
+   "passed": false
+  },
+  "events": [
+   {
+    "expected": {
+     "number": 267,
+     "color": "green",
+     "flash_ms": 1200,
+     "beep_ms": 1600,
+     "offset_ms": 400
+    },
+    "reported": {
+     "number": 267,
+     "color": "green",
+     "flash_ms": 1200,
+     "beep_ms": 1400,
+     "offset_ms": 200
+    },
+    "error_ms": {
+     "flash_ms": 0,
+     "beep_ms": -200,
+     "offset_ms": -200
+    },
+    "clear_flash_pts_ms": [
+     1200,
+     1240,
+     1280,
+     1320,
+     1360
+    ],
+    "clear_wav_pages": [
+     1,
+     2
+    ]
+   },
+   {
+    "expected": {
+     "number": 359,
+     "color": "purple",
+     "flash_ms": 3600,
+     "beep_ms": 3120,
+     "offset_ms": -480
+    },
+    "reported": {
+     "number": 359,
+     "color": "purple",
+     "flash_ms": 3600,
+     "beep_ms": 3320,
+     "offset_ms": -280
+    },
+    "error_ms": {
+     "flash_ms": 0,
+     "beep_ms": 200,
+     "offset_ms": 200
+    },
+    "clear_flash_pts_ms": [
+     3600,
+     3640,
+     3680,
+     3720,
+     3760
+    ],
+    "clear_wav_pages": [
+     1,
+     3,
+     10
+    ]
+   },
+   {
+    "expected": {
+     "number": 768,
+     "color": "red",
+     "flash_ms": 6320,
+     "beep_ms": 6040,
+     "offset_ms": -280
+    },
+    "reported": {
+     "number": 768,
+     "color": "red",
+     "flash_ms": 6320,
+     "beep_ms": 6040,
+     "offset_ms": -280
+    },
+    "error_ms": {
+     "flash_ms": 0,
+     "beep_ms": 0,
+     "offset_ms": 0
+    },
+    "clear_flash_pts_ms": [
+     6320,
+     6360,
+     6400,
+     6440,
+     6480
+    ],
+    "clear_wav_pages": [
+     1,
+     3,
+     5,
+     13
+    ]
+   },
+   {
+    "expected": {
+     "number": 208,
+     "color": "blue",
+     "flash_ms": 8040,
+     "beep_ms": 8520,
+     "offset_ms": 480
+    },
+    "reported": {
+     "number": 208,
+     "color": "blue",
+     "flash_ms": 8040,
+     "beep_ms": 8120,
+     "offset_ms": 80
+    },
+    "error_ms": {
+     "flash_ms": 0,
+     "beep_ms": -400,
+     "offset_ms": -400
+    },
+    "clear_flash_pts_ms": [
+     8040,
+     8080,
+     8120,
+     8160,
+     8200
+    ],
+    "clear_wav_pages": [
+     1,
+     3,
+     6
+    ]
+   },
+   {
+    "expected": {
+     "number": 120,
+     "color": "yellow",
+     "flash_ms": 11160,
+     "beep_ms": 10760,
+     "offset_ms": -400
+    },
+    "reported": {
+     "number": 120,
+     "color": "yellow",
+     "flash_ms": 11160,
+     "beep_ms": 11360,
+     "offset_ms": 200
+    },
+    "error_ms": {
+     "flash_ms": 0,
+     "beep_ms": 600,
+     "offset_ms": 600
+    },
+    "clear_flash_pts_ms": [
+     11160,
+     11200,
+     11240,
+     11280,
+     11320
+    ],
+    "clear_wav_pages": [
+     1,
+     3,
+     7
+    ]
+   },
+   {
+    "expected": {
+     "number": 855,
+     "color": "orange",
+     "flash_ms": 12840,
+     "beep_ms": 12840,
+     "offset_ms": 0
+    },
+    "reported": {
+     "number": 855,
+     "color": "orange",
+     "flash_ms": 12840,
+     "beep_ms": 12760,
+     "offset_ms": -80
+    },
+    "error_ms": {
+     "flash_ms": 0,
+     "beep_ms": -80,
+     "offset_ms": -80
+    },
+    "clear_flash_pts_ms": [
+     12840,
+     12880,
+     12920,
+     12960,
+     13000
+    ],
+    "clear_wav_pages": [
+     1,
+     3,
+     7,
+     9,
+     16
+    ]
+   }
+  ],
+  "pages": [
+   {
+    "step": 2,
+    "interval_ms": [
+     0.0,
+     21000.0
+    ],
+    "fps": 1.1,
+    "jpeg_ms": [
+     0,
+     920,
+     1840,
+     2760,
+     3640,
+     4560,
+     5480,
+     6400,
+     7280,
+     8200,
+     9120,
+     10000,
+     10920,
+     11840,
+     12760,
+     13640,
+     14560,
+     15480,
+     16400,
+     17280,
+     18200,
+     19120,
+     20000,
+     20920
+    ],
+    "wav_bytes": 672044,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 3,
+    "interval_ms": [
+     1120.0,
+     2080.0
+    ],
+    "fps": 25.0,
+    "jpeg_ms": [
+     1120,
+     1160,
+     1200,
+     1240,
+     1280,
+     1320,
+     1360,
+     1400,
+     1440,
+     1480,
+     1520,
+     1560,
+     1600,
+     1640,
+     1680,
+     1720,
+     1760,
+     1800,
+     1840,
+     1880,
+     1920,
+     1960,
+     2000,
+     2040
+    ],
+    "wav_bytes": 30764,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 4,
+    "interval_ms": [
+     2720.0,
+     21000.0
+    ],
+    "fps": 1.1,
+    "jpeg_ms": [
+     2720,
+     3640,
+     4560,
+     5480,
+     6360,
+     7280,
+     8200,
+     9120,
+     10000,
+     10920,
+     11840,
+     12720,
+     13640,
+     14560,
+     15480,
+     16360,
+     17280,
+     18200,
+     19120,
+     20000,
+     20920
+    ],
+    "wav_bytes": 585004,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 5,
+    "interval_ms": [
+     3200.0,
+     3840.0
+    ],
+    "fps": 25.0,
+    "jpeg_ms": [
+     3200,
+     3240,
+     3280,
+     3320,
+     3360,
+     3400,
+     3440,
+     3480,
+     3520,
+     3560,
+     3600,
+     3640,
+     3680,
+     3720,
+     3760,
+     3800
+    ],
+    "wav_bytes": 20524,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 6,
+    "interval_ms": [
+     5880.0,
+     6720.0
+    ],
+    "fps": 25.0,
+    "jpeg_ms": [
+     5880,
+     5920,
+     5960,
+     6000,
+     6040,
+     6080,
+     6120,
+     6160,
+     6200,
+     6240,
+     6280,
+     6320,
+     6360,
+     6400,
+     6440,
+     6480,
+     6520,
+     6560,
+     6600,
+     6640,
+     6680
+    ],
+    "wav_bytes": 26924,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 7,
+    "interval_ms": [
+     7760.0,
+     8720.0
+    ],
+    "fps": 25.0,
+    "jpeg_ms": [
+     7760,
+     7800,
+     7840,
+     7880,
+     7920,
+     7960,
+     8000,
+     8040,
+     8080,
+     8120,
+     8160,
+     8200,
+     8240,
+     8280,
+     8320,
+     8360,
+     8400,
+     8440,
+     8480,
+     8520,
+     8560,
+     8600,
+     8640,
+     8680
+    ],
+    "wav_bytes": 30764,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 8,
+    "interval_ms": [
+     8800.0,
+     13600.0
+    ],
+    "fps": 5.0,
+    "jpeg_ms": [
+     8800,
+     9000,
+     9200,
+     9400,
+     9600,
+     9800,
+     10000,
+     10200,
+     10400,
+     10600,
+     10800,
+     11000,
+     11200,
+     11400,
+     11600,
+     11800,
+     12000,
+     12200,
+     12400,
+     12600,
+     12800,
+     13000,
+     13200,
+     13400
+    ],
+    "wav_bytes": 153644,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 9,
+    "interval_ms": [
+     10880.0,
+     11440.0
+    ],
+    "fps": 25.0,
+    "jpeg_ms": [
+     10880,
+     10920,
+     10960,
+     11000,
+     11040,
+     11080,
+     11120,
+     11160,
+     11200,
+     11240,
+     11280,
+     11320,
+     11360,
+     11400
+    ],
+    "wav_bytes": 17964,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 10,
+    "interval_ms": [
+     12600.0,
+     13400.0
+    ],
+    "fps": 25.0,
+    "jpeg_ms": [
+     12600,
+     12640,
+     12680,
+     12720,
+     12760,
+     12800,
+     12840,
+     12880,
+     12920,
+     12960,
+     13000,
+     13040,
+     13080,
+     13120,
+     13160,
+     13200,
+     13240,
+     13280,
+     13320,
+     13360
+    ],
+    "wav_bytes": 25644,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 11,
+    "interval_ms": [
+     3120.0,
+     3680.0
+    ],
+    "fps": 1.0,
+    "jpeg_ms": [],
+    "wav_bytes": 17964,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 12,
+    "interval_ms": [
+     3260.0,
+     3360.0
+    ],
+    "fps": 1.0,
+    "jpeg_ms": [],
+    "wav_bytes": 3244,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 13,
+    "interval_ms": [
+     1300.0,
+     1520.0
+    ],
+    "fps": 1.0,
+    "jpeg_ms": [],
+    "wav_bytes": 7084,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 14,
+    "interval_ms": [
+     5940.0,
+     6160.0
+    ],
+    "fps": 1.0,
+    "jpeg_ms": [],
+    "wav_bytes": 7084,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 15,
+    "interval_ms": [
+     8020.0,
+     8240.0
+    ],
+    "fps": 1.0,
+    "jpeg_ms": [],
+    "wav_bytes": 7084,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 16,
+    "interval_ms": [
+     11260.0,
+     11500.0
+    ],
+    "fps": 1.0,
+    "jpeg_ms": [],
+    "wav_bytes": 7724,
+    "ambiguous_budget": false
+   },
+   {
+    "step": 17,
+    "interval_ms": [
+     12660.0,
+     12880.0
+    ],
+    "fps": 1.0,
+    "jpeg_ms": [],
+    "wav_bytes": 7084,
+    "ambiguous_budget": false
+   }
+  ]
+ }
+]

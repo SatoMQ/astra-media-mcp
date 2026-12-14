@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.mp4 binary
+*.png binary
+*.wav binary
+# Preserve the bytes hashed in the blind QA manifests.
+docs/qa-first.md -text
+docs/qa-second.md -text

@@ -1,0 +1,42 @@
+{"active": false, "connected": false, "location": true, "mode": "new_project", "status": "incompatible", "version": "2.5.1"}
+{"active": true, "connected": true, "location": true, "mode": "new_project", "status": "retest", "version": "2.5.1"}
+{"active": true, "connected": true, "location": true, "mode": "new_project", "status": "retest", "version": "2.5.1"}
+{"mode": "blind", "passed": false, "status": "KeyError"}
+{"mode": "frames", "passed": false, "status": "KeyError"}
+{"active": true, "connected": true, "location": true, "mode": "new_project", "status": "retest", "version": "2.5.1"}
+{"active": true, "connected": true, "location": true, "mode": "new_project", "status": "retest", "version": "2.5.1"}
+{"mode": "audio", "passed": false, "status": "KeyError"}
+{"mode": "av", "passed": false, "status": "KeyError"}
+{"active": true, "connected": true, "location": true, "mode": "new_project", "status": "retest", "version": "2.5.1"}
+{"active": true, "connected": true, "location": true, "mode": "new_project", "status": "retest", "version": "2.5.1"}
+{"active": true, "connected": true, "location": true, "mode": "new_project", "status": "retest", "version": "2.5.1"}
+{"active": true, "connected": true, "location": true, "mode": "new_project", "status": "retest", "version": "2.5.1"}
+{"av_pages": 10, "mode": "long_local", "overview_frames": 10, "passed": true, "peak_base64_bytes": 1325572, "seconds": 300}
+{"av_pages": 30, "mode": "long_local", "overview_frames": 10, "passed": true, "peak_base64_bytes": 1325572, "seconds": 900}
+{"failed_views": 0, "frames": 0, "jpeg_bytes": 0, "mode": "audio", "passed": true, "peak_input_tokens": 9717, "points": 6, "revisits": 15, "scores": {"beep_ms": 5, "phrase": 1}, "status": "graded", "steps": 7, "sum_input_tokens": 56474, "total": 6, "views": 16, "wav_bytes": 1343744}
+{"failed_views": 0, "frames": 208, "jpeg_bytes": 184531, "mode": "av", "passed": false, "peak_input_tokens": 10983, "points": 21, "reviews_valid": true, "revisits": 15, "scores": {"beep_ms": 1, "color": 6, "flash_ms": 6, "number": 6, "offset_ms": 1, "phrase": 1}, "status": "graded", "steps": 7, "sum_input_tokens": 63156, "total": 31, "views": 16, "wav_bytes": 1452224}
+{"failed_views": 0, "frames": 217, "jpeg_bytes": 220531, "mode": "frames", "passed": true, "peak_input_tokens": 9335, "points": 15, "revisits": 12, "scores": {"color": 5, "flash_ms": 5, "number": 5}, "status": "graded", "steps": 15, "sum_input_tokens": 126247, "total": 15, "views": 13, "wav_bytes": 0}
+{"av_pages": 60, "mode": "long_local", "overview_frames": 10, "passed": true, "peak_base64_bytes": 1326236, "seconds": 1800}
+{"failed_views": 0, "frames": 170, "jpeg_bytes": 140204, "mode": "blind", "passed": false, "peak_input_tokens": 9955, "points": 24, "reviews_valid": true, "revisits": 15, "scores": {"beep_ms": 4, "color": 5, "flash_ms": 5, "number": 5, "offset_ms": 4, "phrase": 1}, "status": "graded", "steps": 14, "sum_input_tokens": 117914, "total": 26, "views": 16, "wav_bytes": 1335104}
+{"complete": true, "false_negative": 2, "false_positive": 0, "frames": 7298, "isolated": true, "median_abs_transient_delta_ms": 27.0, "mismatch": true, "mode": "local_telemetry_qwen3_4b", "motion_ok": false, "music_sign_ok": false, "presses": 344, "reviews": 4, "sample": 52, "transients": 375, "true_positive": 0}
+{"av_pages": 10, "mode": "long_local", "overview_frames": 10, "passed": true, "peak_base64_bytes": 1325572, "seconds": 300}
+{"av_pages": 30, "mode": "long_local", "overview_frames": 10, "passed": true, "peak_base64_bytes": 1325572, "seconds": 900}
+{"failed_views": 0, "frames": 22, "jpeg_bytes": 118741, "mode": "long_live", "passed": true, "peak_input_tokens": 7800, "revisits": 1, "seconds": 300, "steps": 4, "sum_input_tokens": 27885, "views": 2, "wav_bytes": 64044}
+{"failed_views": 0, "frames": 22, "jpeg_bytes": 121726, "mode": "long_live", "passed": true, "peak_input_tokens": 7789, "revisits": 1, "seconds": 900, "steps": 4, "sum_input_tokens": 27832, "views": 2, "wav_bytes": 64044}
+{"av_pages": 60, "mode": "long_local", "overview_frames": 10, "passed": true, "peak_base64_bytes": 1326236, "seconds": 1800}
+{"active": true, "connected": true, "location": true, "mode": "doctor", "status": "verified", "version": "2.5.1"}
+{"failed_views": 0, "frames": 22, "jpeg_bytes": 119478, "mode": "long_live", "passed": true, "peak_input_tokens": 7817, "revisits": 1, "seconds": 1800, "steps": 4, "sum_input_tokens": 27867, "views": 2, "wav_bytes": 64044}
+{"failed_views": 0, "frames": 170, "jpeg_bytes": 140204, "mode": "budget_blind", "over_budget_steps": 0, "peak_input_tokens": 9955, "revisits": 15, "steps": 14, "sum_input_tokens": 117914, "views": 16, "wav_bytes": 1335104}
+{"failed_views": 0, "frames": 217, "jpeg_bytes": 220531, "mode": "budget_frames", "over_budget_steps": 0, "peak_input_tokens": 9335, "revisits": 12, "steps": 15, "sum_input_tokens": 126247, "views": 13, "wav_bytes": 0}
+{"failed_views": 0, "frames": 208, "jpeg_bytes": 184531, "mode": "budget_av", "over_budget_steps": 2, "peak_input_tokens": 10983, "revisits": 15, "steps": 7, "sum_input_tokens": 63156, "views": 16, "wav_bytes": 1452224}
+{"failed_views": 0, "frames": 0, "jpeg_bytes": 0, "mode": "budget_audio", "over_budget_steps": 0, "peak_input_tokens": 9717, "revisits": 15, "steps": 7, "sum_input_tokens": 56474, "views": 16, "wav_bytes": 1343744}
+{"active": true, "connected": true, "location": true, "mode": "new_project", "status": "retest", "version": "2.5.1"}
+{"active": true, "connected": true, "location": true, "mode": "new_project", "status": "retest", "version": "2.5.1"}
+{"active": true, "connected": true, "location": true, "mode": "doctor", "status": "verified", "version": "2.5.1"}
+{"failed_views": 0, "frames": 191, "fresh": true, "jpeg_bytes": 162500, "mode": "blind", "over_budget_steps": 0, "passed": false, "peak_input_tokens": 10372, "points": 23, "reviews_valid": true, "revisits": 15, "scores": {"beep_ms": 2, "color": 6, "flash_ms": 6, "number": 6, "offset_ms": 2, "phrase": 1}, "status": "graded", "steps": 18, "sum_input_tokens": 154933, "total": 31, "views": 16, "wav_bytes": 1425664}
+{"failed_views": 0, "frames": 188, "fresh": true, "jpeg_bytes": 166982, "mode": "av", "over_budget_steps": 0, "passed": false, "peak_input_tokens": 9491, "points": 23, "reviews_valid": true, "revisits": 15, "scores": {"beep_ms": 2, "color": 6, "flash_ms": 6, "number": 6, "offset_ms": 2, "phrase": 1}, "status": "graded", "steps": 18, "sum_input_tokens": 154442, "total": 31, "views": 16, "wav_bytes": 1620544}
+{"checks": 19, "covered": 6, "max_error_ms": 0.75, "mode": "wav_audit_av", "tones": 6, "verified_wavs": 16}
+{"checks": 19, "covered": 6, "max_error_ms": 0.75, "mode": "wav_audit_blind", "tones": 6, "verified_wavs": 16}
+{"checks": 19, "covered": 5, "max_error_ms": 0.75, "mode": "wav_audit_blind", "tones": 5, "verified_wavs": 16}
+{"checks": 15, "covered": 6, "max_error_ms": 0.75, "mode": "wav_audit_av", "tones": 6, "verified_wavs": 16}
+{"checks": 14, "covered": 5, "max_error_ms": 0.75, "mode": "wav_audit_audio", "tones": 5, "verified_wavs": 16}

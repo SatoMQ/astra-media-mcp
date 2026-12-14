@@ -1,0 +1,44 @@
+{
+  "reference": {
+    "start": 1.0,
+    "end": 8.0
+  },
+  "candidate": {
+    "start": 0.990666667,
+    "end": 7.990666666999999
+  },
+  "visual_difference": 0.00653,
+  "largest_changes": [
+    {
+      "a_seconds": 5.95,
+      "b_seconds": 5.95,
+      "mean_pixel_difference": 0.0178
+    },
+    {
+      "a_seconds": 6.55,
+      "b_seconds": 6.533,
+      "mean_pixel_difference": 0.0159
+    },
+    {
+      "a_seconds": 7.117,
+      "b_seconds": 7.117,
+      "mean_pixel_difference": 0.0118
+    }
+  ],
+  "reference_audio": {
+    "start_seconds": 1.0,
+    "end_seconds": 8.0,
+    "sample_rate": 16000,
+    "rms_dbfs": -32.82,
+    "dominant_hz": 1240.0
+  },
+  "candidate_audio": {
+    "start_seconds": 0.990666667,
+    "end_seconds": 7.990666666999999,
+    "sample_rate": 16000,
+    "rms_dbfs": -32.9,
+    "dominant_hz": 1242.0
+  },
+  "audio_difference": 0.00020954495782370477,
+  "seconds": 1.4297832000011113
+}
